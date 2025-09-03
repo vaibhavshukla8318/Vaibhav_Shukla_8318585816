@@ -3,6 +3,7 @@
 🚀 Passionate **Full Stack Developer** with experience in building responsive and scalable web applications using **MERN stack**. Skilled in **Java, C++, SQL, Linux commands, and Data Structures & Algorithms**.  
 
 ## 🔹 About Me  
+- 👨‍💻 Full Stack Developer | MERN Stack | React.js | Node.js | SQL | Java
 - 🌱 Currently enhancing my skills in **Full Stack Development & DSA**  
 - 💻 Built multiple projects using **React.js, Node.js, Express.js, MongoDB**  
 - 🔗 Portfolio: [View Here](https://personal-portfolio8318.netlify.app/)  
